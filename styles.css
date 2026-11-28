@@ -237,3 +237,24 @@ h1 > span:first-child { font-size: 3.5rem; }
   .profile-portrait { margin-top: 44px; }
   .bio p:first-child { font-size: 1.0625rem; }
 }
+
+/* Research and course updates, November 2026. */
+.education-detail {font-size:1rem;color:#626262;margin-top:.45rem;line-height:1.6;}
+.paper-subtitle {font-size:1.1rem;line-height:1.5;margin:1rem 0 .7rem;}
+.paper-authors {font-size:.9rem;color:#666;line-height:1.65;}
+.paper-summary {font-size:1rem;line-height:1.8;margin-top:1.25rem;}
+.paper-links {display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.2rem;font-size:1rem;}
+.paper-links a {text-decoration:underline;text-underline-offset:.25rem;}
+.course-projects {margin-top:3rem;}
+.course-projects > h3 {font-size:1.4rem;margin:0 0 1.6rem;}
+.course-projects article {margin:1.5rem 0 2rem;max-width:780px;}
+.course-projects h4 {font-size:1.2rem;margin:0 0 .35rem;}
+.course-projects p {font-size:1rem;line-height:1.8;margin:.4rem 0;}
+.course-projects .project-tech {font-size:.9rem;color:#777;}
+.honors-section {padding-top:2rem;padding-bottom:3.5rem;}
+.honors-section h2 {font-size:1.5rem;margin-bottom:1.5rem;}
+.honors-section ul {padding-left:1.2rem;}
+.honors-section li {font-size:1rem;line-height:1.8;margin-bottom:.65rem;}
+.academic-rank {font-size:.95rem;color:#666;line-height:1.7;}
+.project-intro .paper-subtitle, .project-intro .paper-authors,
+.project-intro .paper-summary, .project-intro .paper-links {grid-column:1/-1;}

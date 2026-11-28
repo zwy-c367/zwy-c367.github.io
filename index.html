@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://zwy-c367.github.io/">
   <title>Weihong Zhong · 钟伟洪</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23252525'/%3E%3Cpath d='M10 14l5 20 9-14 9 14 5-20' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2048'%3E%3Crect%20width='48'%20height='48'%20rx='12'%20fill='%23252525'/%3E%3Cpath%20d='M10%2014l5%2020%209-14%209%2014%205-20'%20fill='none'%20stroke='%23ffffff'%20stroke-width='3.5'%20stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -34,11 +34,11 @@
       <div class="profile-heading">
         <h1 id="hero-title"><span lang="zh-CN">钟伟洪</span><span class="english-name">Weihong <em>Zhong</em></span></h1>
         <p class="affiliation"><span data-i18n="university">Sichuan Agricultural University</span> · <span data-i18n="undergraduate">Undergraduate</span></p>
-      </div>
+      <p class="education-detail" data-i18n="educationDetails">Information and Computing Science · Class of 2028 (expected)</p></div>
       <figure class="profile-portrait"><img src="weihong-portrait-academic.png" alt="钟伟洪 · Weihong Zhong" width="1254" height="1254" fetchpriority="high"></figure>
       <div class="profile-story"><div id="about" class="bio">
-        <p data-i18n="aboutLead">I’m an undergraduate at Sichuan Agricultural University. My interests are embodied intelligence, video generation, and computer vision.</p>
-        <p data-i18n="aboutBody">Recently, I’ve been working on ParaMorph, a collaborative embodied intelligence project. I handle XVLA-wu training and evaluation on LIBERO and Meta-World, as well as reproducing related methods.</p>
+        <p data-i18n="aboutLead">I’m Weihong Zhong, an undergraduate in Information and Computing Science at Sichuan Agricultural University, expecting to graduate in 2028. My interests are embodied intelligence, video generation, and computer vision.</p>
+        <p data-i18n="aboutBody">I am a co-first author of MorphAct, submitted to ICLR 2027. I work on X-VLA training and evaluation, RoboCasa365 motivation experiments, and LIBERO ablations.</p>
       </div>
       <div class="profile-links"><a href="mailto:zhongweihong11111@gmail.com">Email</a><a href="https://github.com/zwy-c367" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
     </section>
@@ -50,8 +50,8 @@
           <div class="research-label" data-i18n="researchCurrent">Current work</div>
           <h3 id="embodied-title" lang="zh-CN">具身智能</h3>
           <p class="research-english" lang="en">Embodied intelligence</p>
-          <p class="research-description" data-i18n="embodiedDescription">Training and evaluating XVLA-wu on LIBERO and Meta-World.</p>
-          <a class="research-project-link" href="#paramorph-title"><span data-i18n="relatedProject">Related project</span><span>ParaMorph</span></a>
+          <p class="research-description" data-i18n="embodiedDescription">Context-dependent adaptation of vision–language–action models, with training and evaluation on LIBERO and Meta-World.</p>
+          <a class="research-project-link" href="#paramorph-title"><span data-i18n="relatedProject">Related project</span><span>MorphAct</span></a>
         </article>
         <div class="research-secondary">
           <article aria-labelledby="video-title">
@@ -69,60 +69,29 @@
     </section>
 
     <section class="projects-section shell" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><div class="section-marker"><h2 id="projects-title" data-i18n="projectsTitle">Research & projects</h2></div></div>
+      <div class="section-heading"><div class="section-marker"><h2 id="projects-title" data-i18n="projectsTitle">Research &amp; projects</h2></div></div>
       <div class="project-column"><article class="featured-project" aria-labelledby="paramorph-title">
         <div class="project-intro">
-          <div class="project-kicker" data-i18n="projectType">Collaborative project</div>
-          <h3 id="paramorph-title">ParaMorph</h3>
-          <div class="project-access"><span data-i18n="privateRepo">Private collaborative repository</span></div>
-        </div>
+          <div class="project-kicker" data-i18n="projectType">Research manuscript</div>
+          <h3 id="paramorph-title">MorphAct</h3>
+          <div class="project-access"><span data-i18n="privateRepo">Co-first author · Submitted to ICLR 2027</span></div>
+        <p class="paper-subtitle" data-i18n="paperTitle">Contextual Parameterization of Vision–Language–Action Models</p><p class="paper-authors" data-i18n="paperAuthors">Ziyan Liu*, Jiting Liu*, Weihong Zhong*, et al. · * Equal contribution</p><p class="paper-summary" data-i18n="methodSummary">MorphAct generates context-dependent low-rank updates for vision–language and action modules. Adapted visual–language representations condition action-side parameter generation, allowing a shared policy to adapt across changing manipulation contexts.</p><div class="paper-links"><a href="https://zwy-c367.github.io/morphact-website/assets/MorphAct-paper.pdf" target="_blank" rel="noopener noreferrer" data-i18n="paperLink">Read manuscript</a><a href="https://zwy-c367.github.io/morphact-website/" target="_blank" rel="noopener noreferrer" data-i18n="projectLink">Project page</a></div></div>
         <div class="project-details">
-          <div class="project-role"><span class="meta-label" data-i18n="myContribution">My role</span><p data-i18n="roleBody">I’m responsible for training and evaluating XVLA-wu on LIBERO and Meta-World, and reproducing related methods.</p></div>
-          <div class="project-milestone"><div class="milestone-title"><h4 data-i18n="completedTitle">XVLA-wu · Training & evaluation</h4><span class="status status-complete" data-i18n="completed">Completed</span></div><p data-i18n="completedBody">Training and evaluation on both benchmarks are complete. Results for the selected checkpoints are listed below.</p></div>
-          <div class="project-milestone"><div class="milestone-title"><h4 data-i18n="ongoingTitle">Motivational experiments</h4><span class="status status-ongoing" data-i18n="inTraining">In training</span></div><p data-i18n="ongoingBody">I’m currently running the motivation experiments on RoboCasa365 with π0.5. The plan is to compare LoRA adaptation across manipulation directions using gradient similarity, cross-operation success rates, and parameter trajectories.</p></div>
-          <div class="project-updated"><span data-i18n="updated">Last updated</span><time datetime="2026-09-19">2026.09.19</time></div>
+          <div class="project-role"><span class="meta-label" data-i18n="myContribution">My role</span><p data-i18n="roleBody">I am responsible for X-VLA training and evaluation on LIBERO and Meta-World, related method reproduction, RoboCasa365 motivation experiments, and LIBERO ablations.</p></div>
+          <div class="project-milestone"><div class="milestone-title"><h4 data-i18n="completedTitle">X-VLA · Training &amp; evaluation</h4><span class="status status-complete" data-i18n="completed">Completed</span></div><p data-i18n="completedBody">Completed evaluation across 40 LIBERO tasks and 50 Meta-World tasks. The results below correspond to the X-VLA branch reported in our manuscript.</p></div>
+          <div class="project-milestone"><div class="milestone-title"><h4 data-i18n="ongoingTitle">Motivation &amp; ablation studies</h4><span class="status status-complete" data-i18n="inTraining">Completed</span></div><p data-i18n="ongoingBody">On RoboCasa365, I worked on diagnostics of cross-task gradient alignment and one-step transfer. On LIBERO, I evaluated generation conditions, single-module adaptation, and representation coupling to examine the design choices behind MorphAct.</p></div>
+          <div class="project-updated"><span data-i18n="updated">Last updated</span><time datetime="2026-11-28">2026.11.28</time></div>
         </div>
 
         <section class="project-results" id="results" aria-labelledby="results-title">
-          <div class="results-heading"><div><h4 id="results-title" data-i18n="resultsTitle">Evaluation results</h4></div><span class="results-context" data-i18n="resultsContext">X-VLA-WU · selected checkpoints</span></div>
-          <div class="results-grid">
-            <div class="benchmark-card">
-              <div class="benchmark-heading"><h5>LIBERO</h5><span class="checkpoint-badge">70k <span data-i18n="steps">steps</span></span></div>
-              <div class="big-result">96.60<span>%</span></div>
-              <p class="result-count">1,932 / 2,000 <span data-i18n="successfulEpisodes">successful episodes</span></p>
-              <p class="result-gain"><strong>+3.55 <span data-i18n="pp">pp</span></strong><span data-i18n="liberoComparator">vs. team-evaluated XVLA (93.05%)</span></p>
-              
-              <details class="result-details"><summary><span data-i18n="liberoDetails">Suite breakdown & checkpoints</span><span class="detail-sign" aria-hidden="true">+</span></summary>
-                <div class="table-scroll" tabindex="0" role="region" aria-label="LIBERO evaluation results" data-aria-i18n="liberoTableLabel"><table class="results-table"><caption data-i18n="liberoCaption">X-VLA-WU · 500 episodes per suite</caption><thead><tr><th scope="col" data-i18n="suite">Suite</th><th scope="col">70k</th><th scope="col">50k</th><th scope="col">64k</th></tr></thead><tbody><tr><th scope="row">Spatial</th><td class="selected-result"><strong>99.40%</strong><span class="cell-count">497 / 500</span></td><td>97.00%</td><td>98.80%</td></tr>
-<tr><th scope="row">Object</th><td class="selected-result"><strong>98.20%</strong><span class="cell-count">491 / 500</span></td><td>98.40%</td><td>99.20%</td></tr>
-<tr><th scope="row">Goal</th><td class="selected-result"><strong>95.60%</strong><span class="cell-count">478 / 500</span></td><td>93.80%</td><td>95.40%</td></tr>
-<tr><th scope="row">Long</th><td class="selected-result"><strong>93.20%</strong><span class="cell-count">466 / 500</span></td><td>87.00%</td><td>87.60%</td></tr></tbody><tfoot><tr><th scope="row" data-i18n="overall">Overall</th><td class="selected-result">96.60%</td><td>94.05%</td><td>95.25%</td></tr></tfoot></table></div>
-                <p class="result-note" data-i18n="liberoNote">These columns compare checkpoints of X-VLA-WU. The separately reported 93.05% XVLA result comes from the team’s evaluation of official weights, not the paper’s reported score.</p>
-              </details>
-            </div>
-            <div class="benchmark-card">
-              <div class="benchmark-heading"><h5>Meta-World</h5><span class="checkpoint-badge">82k <span data-i18n="steps">steps</span></span></div>
-              <div class="big-result">72.40<span>%</span></div>
-              <p class="result-count">724 / 1,000 <span data-i18n="successfulEpisodes">successful episodes</span></p>
-              <p class="result-gain"><strong>+3.90 <span data-i18n="pp">pp</span></strong><span data-i18n="metaComparator">vs. X-VLA-WU at 50k (68.50%)</span></p>
-              
-              <details class="result-details"><summary><span data-i18n="metaDetails">Difficulty breakdown & checkpoints</span><span class="detail-sign" aria-hidden="true">+</span></summary>
-                <div class="table-scroll" tabindex="0" role="region" aria-label="Meta-World evaluation results" data-aria-i18n="metaTableLabel"><table class="results-table"><caption data-i18n="metaCaption">50 tasks · 20 episodes per task at 82k</caption><thead><tr><th scope="col" data-i18n="difficulty">Difficulty</th><th scope="col">82k</th><th scope="col">50k</th><th scope="col">Δ <span data-i18n="pp">pp</span></th></tr></thead><tbody><tr><th scope="row">Easy<span class="cell-count">28 <span data-i18n="tasks">tasks</span></span></th><td class="selected-result"><strong>86.07%</strong><span class="cell-count">482 / 560</span></td><td>84.29%</td><td class="delta-up">+1.79</td></tr>
-<tr><th scope="row">Medium<span class="cell-count">11 <span data-i18n="tasks">tasks</span></span></th><td class="selected-result"><strong>55.00%</strong><span class="cell-count">121 / 220</span></td><td>41.36%</td><td class="delta-up">+13.64</td></tr>
-<tr><th scope="row">Hard<span class="cell-count">6 <span data-i18n="tasks">tasks</span></span></th><td class="selected-result"><strong>54.17%</strong><span class="cell-count">65 / 120</span></td><td>57.50%</td><td class="delta-down">-3.33</td></tr>
-<tr><th scope="row">Very Hard<span class="cell-count">5 <span data-i18n="tasks">tasks</span></span></th><td class="selected-result"><strong>56.00%</strong><span class="cell-count">56 / 100</span></td><td>53.00%</td><td class="delta-up">+3.00</td></tr></tbody><tfoot><tr><th scope="row" data-i18n="overall">Overall</th><td class="selected-result">72.40%</td><td>68.50%</td><td class="delta-up">+3.90</td></tr></tfoot></table></div>
-                <p class="result-note" data-i18n="metaNote">Overall success is pooled across all episodes, not averaged equally across difficulty groups. Hard decreased by 3.33 pp. The 50k and 82k evaluation plans share 1,000 episodes, seed 4042, a 500-step limit, and 5-step replanning; runtime logs remain to be checked.</p>
-                <div class="checkpoint-history"><span data-i18n="checkpointHistory">Reported checkpoints</span><ol><li><span>37k</span><strong>65.00%</strong></li><li><span>50k</span><strong>68.50%</strong></li><li><span>82k</span><strong>72.40%</strong></li></ol></div>
-              </details>
-            </div>
-          </div>
-          <p class="results-footnote" data-i18n="resultsFootnote">Success counts are transcribed from evaluation screenshots; checkpoint metadata has been checked on the training server. Original per-episode logs remain to be located. Differences are descriptive, not statistical significance claims.</p>
+          <div class="results-heading"><div><h4 id="results-title" data-i18n="resultsTitle">Evaluation results</h4></div><span class="results-context" data-i18n="resultsContext">MorphAct on X-VLA · manuscript results</span></div>
+          <div class="results-grid"><div class="benchmark-card"><div class="benchmark-heading"><h5>LIBERO</h5></div><div class="big-result">96.60<span>%</span></div><p class="result-count">1,932 / 2,000 <span data-i18n="successfulEpisodes">successful episodes</span></p><p class="result-gain"><strong>+3.55 <span data-i18n="pp">pp</span></strong><span data-i18n="liberoComparator">vs. X-VLA baseline (93.05%)</span></p><details class="result-details"><summary><span data-i18n="liberoDetails">Suite-level results</span><span class="detail-sign" aria-hidden="true">+</span></summary><div class="table-scroll" tabindex="0" role="region" aria-label="LIBERO results"><table class="results-table"><caption data-i18n="liberoCaption">500 episodes per suite · baseline vs. MorphAct</caption><thead><tr><th scope="col" data-i18n="suite">Suite</th><th scope="col" data-i18n="baseline">Baseline</th><th scope="col">MorphAct</th></tr></thead><tbody><tr><th scope="row">Spatial</th><td>95.40%</td><td class="selected-result"><strong>99.40%</strong></td></tr><tr><th scope="row">Object</th><td>96.60%</td><td class="selected-result"><strong>98.20%</strong></td></tr><tr><th scope="row">Goal</th><td>96.00%</td><td class="selected-result"><strong>95.60%</strong></td></tr><tr><th scope="row">Long</th><td>84.20%</td><td class="selected-result"><strong>93.20%</strong></td></tr></tbody></table></div><p class="result-note" data-i18n="liberoNote">The baseline is the team’s evaluation of X-VLA. Each method is evaluated over 2,000 episodes.</p></details></div><div class="benchmark-card"><div class="benchmark-heading"><h5>Meta-World MT50</h5></div><div class="big-result">62.81<span>%</span></div><p class="result-count"><span data-i18n="metaMetric">Equal-weight average of four difficulty groups</span></p><p class="result-gain"><strong>+7.27 <span data-i18n="pp">pp</span></strong><span data-i18n="metaComparator">vs. X-VLA baseline (55.54%)</span></p><details class="result-details"><summary><span data-i18n="metaDetails">Difficulty-level results</span><span class="detail-sign" aria-hidden="true">+</span></summary><div class="table-scroll" tabindex="0" role="region" aria-label="Meta-World MT50 results"><table class="results-table"><caption data-i18n="metaCaption">50 tasks · 20 episodes per task</caption><thead><tr><th scope="col" data-i18n="suite">Suite</th><th scope="col" data-i18n="baseline">Baseline</th><th scope="col">MorphAct</th></tr></thead><tbody><tr><th scope="row">Easy</th><td>72.50%</td><td class="selected-result"><strong>86.07%</strong></td></tr><tr><th scope="row">Medium</th><td>46.36%</td><td class="selected-result"><strong>55.00%</strong></td></tr><tr><th scope="row">Hard</th><td>48.30%</td><td class="selected-result"><strong>54.17%</strong></td></tr><tr><th scope="row">Very Hard</th><td>55.00%</td><td class="selected-result"><strong>56.00%</strong></td></tr></tbody></table></div><p class="result-note" data-i18n="metaNote">The headline 62.81% is the equal-weight average of four difficulty groups, as reported in the paper. The pooled success rate is 72.40% (724/1,000); these are different aggregation rules.</p></details></div></div><p class="results-footnote" data-i18n="resultsFootnote">Results follow Tables 1–2 of the submitted manuscript. LIBERO averages four equally sized suites; Meta-World averages four difficulty groups equally. Gains are absolute percentage-point differences.</p>
         </section>
       </article>
-      <a class="learning-project" href="https://github.com/zwy-c367/pytorch" target="_blank" rel="noopener noreferrer"><div class="learning-title"><h3 data-i18n="learningTitle">PyTorch implementations</h3><p data-i18n="learningBody">My earlier learning code for neural networks, image classification, and object detection.</p></div><span class="learning-link">PyTorch </span></a>
+      <section class="course-projects" aria-labelledby="course-title"><h3 id="course-title" data-i18n="courseProjectsTitle">Selected course projects</h3><article><h4 data-i18n="imageProject">Image classification &amp; similarity search</h4><p class="project-tech">PyTorch · ResNet-18 · Streamlit</p><p data-i18n="imageProjectBody">Built a five-class image classifier with PyTorch and ResNet-18 using 400 images. Extracted 512-dimensional features for cosine-similarity retrieval, and implemented an upload, classification, and Top-5 search interface with Streamlit.</p></article><article><h4 data-i18n="agriProject">Smart agriculture · backend &amp; database</h4><p class="project-tech">Python · SQLite · MySQL</p><p data-i18n="agriProjectBody">Contributed the P3 backend and database module: SQLite/MySQL migration, backups, rollback, and configuration handling. Local verification covered 14 tables and 2,123 records, with 7 database regression tests and 17 HTTP permission and parameter assertions.</p></article></section><a class="learning-project" href="https://github.com/zwy-c367/pytorch" target="_blank" rel="noopener noreferrer"><div class="learning-title"><h3 data-i18n="learningTitle">PyTorch implementations</h3><p data-i18n="learningBody">My earlier learning code for neural networks, image classification, and object detection.</p></div><span class="learning-link">PyTorch </span></a>
     </div></section>
 
-    <section class="contact-section shell" id="contact" aria-labelledby="contact-title">
+    <section id="honors" class="honors-section shell" aria-labelledby="honors-title"><h2 id="honors-title" data-i18n="honorsTitle">Honors</h2><ul><li data-i18n="honorMath">Provincial Third Prize · China Undergraduate Mathematical Contest in Modeling</li><li data-i18n="honorShuwei">Honorable Mention (H Award) · 2024 International ShuWei Cup</li><li data-i18n="honorSocial">Outstanding Individual in winter and summer social practice · awarded multiple times</li></ul><p class="academic-rank" data-i18n="honorsRank">Academic standing: required-course weighted rank 26/189; comprehensive rank 21/189.</p></section><section class="contact-section shell" id="contact" aria-labelledby="contact-title">
       <div class="section-marker"><h2 id="contact-title" data-i18n="contactTitle">Contact</h2></div>
       <div class="contact-content"><div class="contact-links"><a class="email-link" href="mailto:zhongweihong11111@gmail.com">zhongweihong11111@gmail.com </a><a class="text-link" href="https://github.com/zwy-c367" target="_blank" rel="noopener noreferrer">GitHub </a></div></div>
     </section>
